@@ -1,6 +1,6 @@
 import { DragEvent, ChangeEvent } from "react";
 import { motion } from "motion/react";
-import { Bell, Plus, CloudUpload, FileText, ShieldCheck, Landmark, Map, StickyNote, Image as ImageIcon } from "lucide-react";
+import { Bell, CloudUpload, FileText, ShieldCheck, Landmark, Map, StickyNote, Image as ImageIcon } from "lucide-react";
 import { DocType } from "../components/DocType";
 
 interface Props {
@@ -36,7 +36,6 @@ export default function Dashboard({ dragActive, onNavigateIntake, onDragOver, on
           transition={{ duration: 0.5 }}
           className="flex flex-col items-center text-center max-w-[800px] w-full"
         >
-
           <h1 className="text-3xl font-semibold text-zinc-800 mb-3 tracking-tight">
             Welcome to Document Intake
           </h1>
@@ -44,14 +43,12 @@ export default function Dashboard({ dragActive, onNavigateIntake, onDragOver, on
             Your centralized hub for property document processing. Add your first listing to begin automated data extraction and listing preparation.
           </p>
 
-
-
           {/* Upload block */}
           <div
             onDragOver={onDragOver}
             onDragLeave={onDragLeave}
             onDrop={onDrop}
-            className={`w-full flex flex-col items-center p-10 bg-white border-2 border-dashed rounded-[2.5rem] shadow-[0_30px_60px_rgba(0,0,0,0.06)] cursor-pointer transition-all duration-300 mb-10 
+            className={`w-full flex flex-col items-center p-10 bg-white border-2 border-dashed rounded-[2.5rem] shadow-[0_30px_60px_rgba(0,0,0,0.06)] cursor-pointer transition-all duration-300 mb-10
               ${dragActive ? "border-blue-400 bg-blue-50/20" : "border-zinc-200 hover:border-blue-200 hover:shadow-[0_35px_70px_rgba(0,0,0,0.08)]"}`}
           >
             <label className="w-full flex flex-col items-center justify-center cursor-pointer">
@@ -86,8 +83,9 @@ export default function Dashboard({ dragActive, onNavigateIntake, onDragOver, on
               </div>
             </div>
           </div>
+
           {/* 3-step process */}
-          <div className="grid grid-cols-3 gap-8 w-full text-left border-t border-zinc-200/60 pt-10">
+          <div className="grid grid-cols-3 gap-8 w-full text-left border-t border-zinc-200/60 pt-10 max-sm:grid-cols-1 max-sm:gap-6">
             <div>
               <p className="text-[10px] font-bold text-[#5A5A40] uppercase tracking-[0.18em] mb-2">01. Upload</p>
               <p className="text-xs text-zinc-500 leading-relaxed">Drop PDFs, images, or ZIP files directly into the portal.</p>
