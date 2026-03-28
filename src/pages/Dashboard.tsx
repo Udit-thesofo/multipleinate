@@ -17,7 +17,7 @@ export default function Dashboard({ dragActive, onNavigateIntake, onDragOver, on
     <div className="min-h-screen bg-[#EEF1F6] text-zinc-900 antialiased flex flex-col overflow-y-auto">
       {/* Top bar */}
       <header className="h-14 flex items-center justify-between px-8 shrink-0">
-        <span className="text-sm font-semibold text-zinc-400 tracking-tight">EstateFlow</span>
+        <span className="text-sm font-semibold text-zinc-400 tracking-tight">Ria</span>
         <div className="flex items-center gap-3">
           <button className="w-8 h-8 rounded-full bg-white/60 border border-zinc-200/60 flex items-center justify-center text-zinc-400 hover:text-zinc-700 transition-colors">
             <Bell className="w-3.5 h-3.5" />
